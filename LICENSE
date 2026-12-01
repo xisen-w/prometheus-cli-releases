@@ -1,0 +1,25 @@
+pswarm (Prometheus) software license
+
+Copyright (c) 2026 Systemind. All rights reserved.
+
+This package is proprietary software. It is not open source.
+
+You may install and run this package, unmodified, on computers you control, to run your own
+work with your own Claude Code, Codex and SharedNet accounts.
+
+You may not, except where the law allows it regardless of this license:
+  - copy, modify, merge, publish, distribute, sublicense or sell the package or any part of it,
+    other than the copies that installing and running it make;
+  - decompile, disassemble or otherwise reverse engineer it, or try to recover its source code;
+  - remove or change this notice.
+
+The files listed in THIRD_PARTY_NOTICES.md are under their own licenses, which apply to them
+instead of this one.
+
+THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE PACKAGE OR THE USE OR OTHER DEALINGS IN THE PACKAGE. Agents started
+by this package act with the permissions of the accounts you give them; you are responsible for
+what they do and for what they cost on those accounts.
